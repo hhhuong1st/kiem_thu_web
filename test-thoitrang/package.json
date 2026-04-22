@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "playwright": "^1.54.2",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9"
+  },
+  "name": "ten-du-an-cua-ban",
+  "version": "1.0.0",
+  "scripts": {
+   "reg": "playwright test tests/coolmate.spec.js --headed"
+  }
+}
